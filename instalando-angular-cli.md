@@ -92,8 +92,13 @@ No inicio, o app do exemplo somente possui um Componente e todas as suas informa
 
 Nome do Arquivo|Tipo de Arquivo|Propósito
 |---|---|---|
-_app.component.css_|CSS|Se coloca todas as Estruturas CSS desse Componente em específico
-_app.component.html_|HTML|Se coloca as tags HTML desse componente em específico
-_app.component.spec.ts_|Teste Unitário| Definimos o Teste Unitário da Página nesse Arquivo
-_app.component.ts_|Typescript| Esse é o arquivo onde definimos toda a Lógica que o nosso Programa deve fazer, como Funções e Variáveis
-_app.module.ts_| Este é o arquivo onde iremos chamar os Componentes, onde iremos importar eles para serem iniciados junto com o Projeto, este é o arquivo que diz para o Angular como conectar a aplicação, onde todos os componentes devem ser declarados aqui
+_app/app.component.css_|CSS|Se coloca todas as Estruturas CSS desse Componente em específico
+_app/app.component.html_|HTML|Se coloca as tags HTML desse componente em específico
+_app/app.component.spec.ts_|Teste Unitário| Definimos o Teste Unitário da Página nesse Arquivo
+_app/app.component.ts_|Typescript| Esse é o arquivo onde definimos toda a Lógica que o nosso Programa deve fazer, como Funções e Variáveis
+_app/app.module.ts_| Módulo de Inicialização|Este é o arquivo onde iremos chamar os Componentes, onde iremos importar eles para serem iniciados junto com o Projeto, este é o arquivo que diz para o Angular como conectar a aplicação, onde todos os componentes devem ser declarados aqui
+
+### Visão Estrutural dos Arquivos Importantes
+
+<img src="images/angular/Estrutura%20Basica%20angular.png">
+
