@@ -101,4 +101,4 @@ _app/app.module.ts_| Módulo de Inicialização|Este é o arquivo onde iremos ch
 ### Visão Estrutural dos Arquivos Importantes
 
 <img src="images/angular/Estrutura%20Basica%20angular.png">
-
+    
