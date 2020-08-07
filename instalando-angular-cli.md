@@ -7,8 +7,19 @@ Utilizamos o Angular CLI para criar Projetos,Gerar Aplicações e Bibliotecas e 
 Para instalar utilizamos o seguinte comando para instalar o Angular CLI no Computador:
 
 ```shell
-npm install -g @angular/cli
+> sudo npm install -g @angular/cli@7.1.4
 ```
+
+Devemos sempre verificar a versão do Angular CLI que queremos instalar, vai fazer toda a diferença
+
+Instalei a versão do Angular CLI `7.1.4` mas quero atualizar para uma versão mais atual, para isso entro no Projeto Angular Criado e uso o seguinte comando:
+
+```shell
+> ng update --all
+```
+
+Dessa forma você vai ter o Projeto e suas Dependencias na ultima versão disponível
+
 
 ### Iniciando um Workspace
 
@@ -17,10 +28,12 @@ Um Workspace é onde iremos trabalhar, onde construimos um Workspace a partir de
 Para criarmos um Template do Angular para Trabalhar primeiro devemos definir qual será o Diretório que iremos trabalhar, é aconselhado que seja criado um Repositório GIT antes, onde iremos acessar esse Repositório pelo terminal e dentro dele usar o seguinte comando:
 
 ```shell
-ng new nome-projeto
+> ng new nome-projeto
 ```
 
 **nome_projeto** é o nome do projeto que você deseja construir
+
+Esse comando vai perguntar o que vc deseja que seu Projeto seja construido em duas perguntas, que tipo de rotas e o estilo de arquivo 
 
 
 ### Entendendo um Workspace
